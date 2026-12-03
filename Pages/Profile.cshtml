@@ -1,0 +1,12 @@
+@page
+@model WtLab12Music.Razor.Pages.ProfileModel
+@{ ViewData["Title"] = "Личный кабинет"; }
+<div class="row justify-content-center py-4"><div class="col-12 col-md-8 col-lg-6">
+    <div class="form-card card border-0 shadow-sm rounded-4"><div class="card-body p-4 p-lg-5">
+        <div class="eyebrow text-purple mb-2"><i class="bi bi-person-circle me-2"></i>MUSIC LIBRARY · WT-12</div>
+        <h1 class="page-title">Личный кабинет</h1>
+        <p class="text-secondary">Вы успешно вошли в систему.</p>
+        <div class="alert alert-success">Пользователь: <strong id="user-login">@Model.UserLogin</strong></div>
+        <div class="d-flex flex-wrap gap-2"><a asp-page="/Tracks/Index" class="btn btn-primary rounded-pill">Медиатека</a><form method="post"><button type="submit" class="btn btn-outline-secondary rounded-pill"><i class="bi bi-box-arrow-right me-2"></i>Выйти</button></form></div>
+    </div></div>
+</div></div>

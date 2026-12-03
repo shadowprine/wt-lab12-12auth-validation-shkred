@@ -1,0 +1,6 @@
+@page
+@model WtLab12Music.Razor.Pages.ErrorModel
+@{
+    ViewData["Title"] = "Ошибка";
+}
+<div class="empty-state text-center rounded-4 p-5"><div class="display-4 fw-bold text-secondary">@Model.StatusCode</div><h1 class="h3 mt-3">@(Model.StatusCode == 404 ? "Страница не найдена" : "Не удалось обработать запрос")</h1><p class="text-secondary">@(Model.StatusCode == 404 ? "Запрошенная запись или страница отсутствует." : "Попробуйте повторить действие позже.")</p><a asp-page="/Index" class="btn btn-primary rounded-pill px-4">На главную</a></div>
